@@ -1,4 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
 "use client";
 
 import LocationSection from "@/components/LocationSection";
@@ -124,7 +123,7 @@ export default function Home() {
             </h1>
             <p className="elegant-text text-xl text-white/90 mb-8">
               Discover a new standard of living in Dubai, United Arab Emirates
-              at "The Spark by ESNAAD", a visionary residential project in
+              at &quot;The Spark by ESNAAD&quot;, a visionary residential project in
               Mohamed Bin Rashid City, District 11, Dubai-UAE.
             </p>
             <button className="luxury-button bg-transparent border border-white text-white px-8 py-3 hover:bg-white hover:text-black transition-all duration-300">
@@ -142,8 +141,8 @@ export default function Home() {
           </h2>
           <div className="max-w-4xl mx-auto">
             <p className="elegant-text text-lg text-gray-600 leading-relaxed mb-8">
-              Welcome to ESNAAD's innovative world, where our flagship project,
-              "The Spark by ESNAAD," in Meydan District 11, Dubai-UAE, is a
+              Welcome to ESNAAD&apos;s innovative world, where our flagship project,
+              &quot;The Spark by ESNAAD,&quot; in Meydan District 11, Dubai-UAE, is a
               testament to our commitment to innovation and high-quality
               developments. This contemporary masterpiece features a B+G+5+R
               building, offering one and two-bedroom Apartments.
@@ -252,9 +251,9 @@ export default function Home() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div>
               <h2 className="section-title text-5xl mb-8 text-gray-900">
-                Why "The Spark
+                Why &quot;The Spark
                 <br />
-                by ESNAAD"?
+                by ESNAAD&quot;?
               </h2>
               <p className="elegant-text text-lg text-gray-600 leading-relaxed mb-8">
                 The Spark by ESNAAD offers a range of community amenities such
@@ -358,7 +357,7 @@ export default function Home() {
               <h3 className="text-2xl font-light mb-4">Modern Architecture</h3>
               <p className="elegant-text text-gray-600 mb-6 leading-relaxed">
                 Featuring a stunning full glass façade, The Spark stands as a
-                beacon of contemporary design in Dubai's skyline, offering
+                beacon of contemporary design in Dubai&apos;s skyline, offering
                 residents both beauty and functionality.
               </p>
               {/* <button className="luxury-button bg-black text-white px-6 py-2 hover:bg-gray-800 transition-all duration-300 flex items-center mx-auto">
@@ -430,7 +429,7 @@ export default function Home() {
               <h3 className="text-2xl font-light mb-4">Strategic Location</h3>
               <p className="elegant-text text-gray-600 mb-6 leading-relaxed">
                 Located in Mohamed Bin Rashid City, District 11, The Spark
-                offers unparalleled access to Dubai's key attractions while
+                offers unparalleled access to Dubai&apos;s key attractions while
                 providing a peaceful residential environment.
               </p>
               {/* <button className="luxury-button bg-black text-white px-6 py-2 hover:bg-gray-800 transition-all duration-300 flex items-center mx-auto">
