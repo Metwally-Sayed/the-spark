@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 'use client';
 
 import React from 'react';
@@ -6,7 +7,7 @@ import React from 'react';
 declare global {
   interface Window {
     initMap: (() => void) | undefined;
-    google: typeof import('google.maps');
+    google: any;
   }
 }
 
